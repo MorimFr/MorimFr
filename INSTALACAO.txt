@@ -1,0 +1,7 @@
+1. No repositório público morimfr/morimfr, copie README.md e as pastas assets, scripts e .github, preservando a estrutura. Não é necessário copiar este guia.
+2. Faça commit na branch main. Em Actions > Profile telemetry > Run workflow, execute manualmente se necessário.
+3. O workflow cria ou atualiza a branch output com os SVGs. Não apague essa branch. A atualização está agendada para 09:23 UTC diariamente (06:23 em Brasília).
+4. Se o workflow não puder publicar, verifique Settings > Actions > General e regras de proteção da branch output. Não é necessário criar PAT nem cadastrar secrets para dados visíveis ao token padrão.
+5. Os gráficos usam a API GitHub, não números fictícios. A visibilidade de contribuições privadas depende da configuração da conta e das permissões. Não há garantia de que todos os commits privados sejam contados.
+6. Os ícones e badges ainda usam Skill Icons e Shields.io. O gerador da cobrinha usa Platane/snk@v3; revise e fixe o SHA do action antes de usar caso deseje imutabilidade da dependência.
+7. As referências de telemetry.svg e snake ficarão indisponíveis até a primeira execução bem-sucedida do workflow. Não foi executado no GitHub nesta entrega.
